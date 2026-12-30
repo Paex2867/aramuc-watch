@@ -1,0 +1,306 @@
+{
+ "https://aramuc.de/": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Anmeldung",
+  "Text: Die Anmeldung zu den Brevets werden wir Mitte Januar öffnen.",
+  "Text: Die Anmeldungen für die beiden Lechtal- und Inn-Isar Rundfahrt sind geschlossen."
+ ],
+ "https://aramuc.de/anmeldung-winter-brevetserie": [
+  "Feld: checkbox submitted[haftungsausschluss][1]",
+  "Feld: checkbox submitted[starterliste][1]",
+  "Feld: email submitted[persoenliche_angaben][honeypot]",
+  "Feld: image ",
+  "Feld: radio submitted[persoenliche_angaben][geschlecht]",
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Feld: text submitted[persoenliche_angaben][adresse][locality]",
+  "Feld: text submitted[persoenliche_angaben][adresse][postal_code]",
+  "Feld: text submitted[persoenliche_angaben][adresse][premise]",
+  "Feld: text submitted[persoenliche_angaben][adresse][thoroughfare]",
+  "Feld: text submitted[persoenliche_angaben][club_nr]",
+  "Feld: text submitted[persoenliche_angaben][nachname]",
+  "Feld: text submitted[persoenliche_angaben][telefon]",
+  "Feld: text submitted[persoenliche_angaben][vorname]",
+  "Text: Anmelden (je 6€)",
+  "Text: Anmeldung Winter-Brevetserie",
+  "Text: Anmeldung Winter-Brevetserie | ARA München / Oberbayern",
+  "Text: Die Anmeldung für die 200 km Lechtal Rundfahrt am 28. Dezember und 300 km Isar-Inn Rundfahrt am 29. Dezember sind geschlossen.",
+  "Text: Die Anmeldungen für die Winter-Brevets in 2027 öffnen wir am 2. Januar .",
+  "Text: sowie die Organisationsform an. Ihm ist bekannt, dass das Mindestalter 18 Jahre ist und die Teilnahme auf eigene Gefahr und Risiko erfolgt und dass er sich auf einer privaten Ausfahrt befindet und die StVO immer zwingend einzuhalten ist. Ihm ist bekannt, dass die Touren auf nicht abgesperrten Wegen und Straßen stattfinden, die nicht vorhersehbare Gefahrenstellen bergen können. Er bestätigt ausdrücklich die Richtigkeit aller von ihm angegebenen Daten. Die Startteilnahme erfolgt erst nach Eingang der Anmeldung und Zahlung des Startgeldes. Eine Rückerstattung des Startgeldes bei Nichtteilnahme erfolgt nicht. Der Teilnehmer erklärt, dass er gesund ist und der Herausforderung des Langstreckenfahrens gewachsen ist. Der Teilnehmer erklärt sich ausserdem damit einverstanden, dass die in der Anmeldung angegebenen Daten elektronisch gespeichert werden dürfen, und die von ihm gemachten Fotos und Videos ohne Vergütungsanspruch veröffentlicht werden dürfen."
+ ],
+ "https://aramuc.de/brevets": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Da dieses Brevet erst im Juli stattfindet, kann es nicht mehr für die finale Anmeldung für PBP `27 genutzt werden.",
+  "Text: Für alle, die noch einen 600er für die finale PBP-Anmeldung brauchen, gibt es den 1.000er und 1200er in verkürzter Version."
+ ],
+ "https://aramuc.de/brevets/1000-km-bayerisch-boehmisches-biere-und-baeder-brevet-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/1200-km-chainreaction-bikeconvoy-ukraine-brevet-mit-zeitlimit-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/1200-km-chainreaction-bikeconvoy-ukraine-etappenfahrt-2025": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Da dieses Brevet erst im Juli stattfindet, kann es nicht mehr für die finale Anmeldung für PBP `27 genutzt werden.",
+  "Text: Für alle, die noch einen 600er für die finale PBP-Anmeldung brauchen, gibt es den 1.000er und 1200er in verkürzter Version."
+ ],
+ "https://aramuc.de/brevets/200-km-10-seen-rundfahrt-2026": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Zur Anmeldung"
+ ],
+ "https://aramuc.de/brevets/200-km-inntal-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/200-km-isen-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Zur Anmeldung"
+ ],
+ "https://aramuc.de/brevets/200-km-lechtal-rundfahrt-2026": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Zur Anmeldung"
+ ],
+ "https://aramuc.de/brevets/200-km-oberland-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/200-km-soli-dachau-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Zur Anmeldung"
+ ],
+ "https://aramuc.de/brevets/200-km-tatzelwurm-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/200-km-toelzer-land-rundfahrt-asphalt-gravel-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/200-km-werdenfelser-frauen-rundfahrt-2024": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Da dieses Brevet erst im Juli stattfindet, kann es nicht mehr für die finale Anmeldung für PBP `27 genutzt werden.",
+  "Text: Für alle, die noch einen 600er für die finale PBP-Anmeldung brauchen, gibt es den 1.000er und 1200er in verkürzter Version."
+ ],
+ "https://aramuc.de/brevets/200-km-werdenfelser-frauen-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/300-km-chiemsee-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/300-km-inn-isar-rundfahrt-2026": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Zur Anmeldung"
+ ],
+ "https://aramuc.de/brevets/300-km-niederbayern-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/300-km-pfaffenwinkel-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/300-km-spargel-hopfen-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Zur Anmeldung"
+ ],
+ "https://aramuc.de/brevets/400-km-bayrische-voralpen-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/400-km-donau-ries-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/400-km-voralpen-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/600-km-allgaeu-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/brevets/600-km-donau-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Für alle, die noch einen 600er für die finale PBP-Anmeldung brauchen, gibt es den 1.000er und 1200er in verkürzter Version."
+ ],
+ "https://aramuc.de/brevets/600-km-grosse-arber-rundfahrt-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/datenschutzerklaerung": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Anmeldedaten: Um sich für den Newsletter anzumelden, reicht es aus, wenn Sie Ihre E-Mailadresse angeben. Optional bitten wir Sie einen Namen, zwecks persönlicher Ansprache im Newsletters anzugeben.",
+  "Text: Die Protokollierung des Anmeldeverfahrens erfolgt auf Grundlage unserer berechtigten Interessen gem. Art. 6 Abs. 1 lit. f DSGVO. Unser Interesse richtet sich auf den Einsatz eines nutzerfreundlichen sowie sicheren Newslettersystems, das sowohl unseren geschäftlichen Interessen dient, als auch den Erwartungen der Nutzer entspricht und uns ferner den Nachweis von Einwilligungen erlaubt.",
+  "Text: Double-Opt-In und Protokollierung: Die Anmeldung zu unserem Newsletter erfolgt in einem sog. Double-Opt-In-Verfahren. D.h. Sie erhalten nach der Anmeldung eine E-Mail, in der Sie um die Bestätigung Ihrer Anmeldung gebeten werden. Diese Bestätigung ist notwendig, damit sich niemand mit fremden E-Mailadressen anmelden kann. Die Anmeldungen zum Newsletter werden protokolliert, um den Anmeldeprozess entsprechend den rechtlichen Anforderungen nachweisen zu können. Hierzu gehört die Speicherung des Anmelde- und des Bestätigungszeitpunkts, als auch der IP-Adresse. Ebenso werden die Änderungen Ihrer bei dem Versanddienstleister gespeicherten Daten protokolliert.",
+  "Text: Inhalt des Newsletters: Wir versenden Newsletter, E-Mails und weitere elektronische Benachrichtigungen mit werblichen Informationen (nachfolgend „Newsletter“) nur mit der Einwilligung der Empfänger oder einer gesetzlichen Erlaubnis. Sofern im Rahmen einer Anmeldung zum Newsletter dessen Inhalte konkret umschrieben werden, sind sie für die Einwilligung der Nutzer maßgeblich. Im Übrigen enthalten unsere Newsletter Informationen zu unseren Leistungen und uns.",
+  "Text: Mit den nachfolgenden Hinweisen informieren wir Sie über die Inhalte unseres Newsletters sowie das Anmelde-, Versand- und das statistische Auswertungsverfahren sowie Ihre Widerspruchsrechte auf. Indem Sie unseren Newsletter abonnieren, erklären Sie sich mit dem Empfang und den beschriebenen Verfahren einverstanden."
+ ],
+ "https://aramuc.de/downloads-superrandonnee": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Der Brevetpass und das Rahmenschild wird versandt, sobald nach Anmeldung die Teilnahmeumlage entrichtet ist."
+ ],
+ "https://aramuc.de/downloads-vinschgau-rundfahrt": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Der Brevetpass und das Rahmenschild wird versandt, sobald nach Anmeldung die Teilnahmeumlage entrichtet ist."
+ ],
+ "https://aramuc.de/downloads-zur-grossen-glockner-rundfahrt": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Der Brevetpass und das Rahmenschild wird versandt, sobald nach Anmeldung die Teilnahmeumlage entrichtet ist."
+ ],
+ "https://aramuc.de/impressum": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/informationen-zur-glockner-rundfahrt": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/infos/allgemeines": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/infos/die-digitale-brevetkarte-als-app-fuer-android-und-ios": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Wichtig: Deine E-Mail Adresse muss die gleiche sein, mit der Du Dich bei den Brevets anmeldest."
+ ],
+ "https://aramuc.de/infos/links": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/infos/paris-brest-paris-2023": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Das längste 2022 gefahrene Brevet (BRM/RM) bestimmt den frühest möglichen Zeitpunkt, ab welchem man sich 2019 bei P-B-P anmelden kann. Eine Serie zu fahren ist nicht erforderlich."
+ ],
+ "https://aramuc.de/infos/reglement": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Zur Durchführung eines Brevets muss jeder Teilnehmer eine Anmeldung ausfüllen und eine Gebühr entrichten, deren Höhe der Organisator festlegt."
+ ],
+ "https://aramuc.de/mit-dem-rad-im-zug": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Herausfordernd wird das Unterfangen dann, wenn man einen Schnellzug nehmen möchte, da diese entweder gar keine Fahrradstellplätze anbieten oder diese schon alle ausgebucht sind."
+ ],
+ "https://aramuc.de/node/139": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/superrandonnee/allgemeines-zur-superrandonnee": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Die Anmeldung für eine Homologation muss i.d.R. spätestens vier Wochen vor dem Start erfolgen, damit wir die nötigen Unterlagen aus Frankreich rechtzeitig ordern können.",
+  "Text: Die Anmeldung zu den Superrandonnées ist in diesem Jahr nur bis zum 4. September möglich. Das gilt auch für einen geplanten Start im September, Oktober"
+ ],
+ "https://aramuc.de/superrandonnee/informationen-und-streckenbeschreibung-zur-vinschgau-rundfahrt": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/superrandonnee/informationen-zur-oetztal-rundfahrt": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Der Hype um den Ötztal Radmarathon wird immer größer und die teuren Startplätze sind stets schon kurz nach Eröffnung der Anmeldung vergriffen. Viel Freude haben dann nur die ganz Harten, die sich im Pulk der 4.000 Starter von Sölden nach Ötz hinunterstürzen, schweißgebadet dort ankommen, um dann entgeistert festzustellen, dass das Kühtai vollkommen mit Radlern zugestopft ist."
+ ],
+ "https://aramuc.de/superrandonnee/nuetzliche-informationen-zur-grossen-glockner-rundfahrt": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Deine Anmeldung ist zwar für einen bestimmten Tag und Uhrzeit vorgemerkt, jedoch hast Du bis zu drei Tage vor dem geplanten Termin die Möglichkeit Deinen Start zu verschieben."
+ ],
+ "https://aramuc.de/superrandonnee/nuetzliche-informationen-zur-oetztal-rundfahrt": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/superrandonnee/nuetzliche-informationen-zur-vinschgau-rundfahrt": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/superrandonnee/reglement-superrandonnee": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Anmeldung",
+  "Text: Der Teilnehmer sollte den Verantwortlichen mindestens 30 Tage vor dem geplanten Starttermin eine Anmeldung zukommen lassen, zusammen mit der Startgebühr. Die Streckenkarten behalten für zwei Jahre, gerechnet ab dem Jahr der Anmeldung, ihre Gültigkeit.",
+  "Text: Die Anmeldung und der Start bei einer Superrandonnée setzt das bedingungslose Einverständnis mit dem vorliegenden Reglement voraus. Jeder Betrug oder Betrugsversuch zieht der Ausschluss des Teilnehmers von allen Organisationsformen von Provence Randonneurs nach sich. Beschwerden oder Widerspüche, aus welchem Grund auch immer, sind in Schriftform an die Direktion Provence Randonneurs zu richten. Diese regelt ohne Zulassung jedweder Berufung den ihr vorgelegten Fall sowie Zweifelsfälle, die sich aus in diesem Reglement unerwähnt gebliebenem ergeben könnten.",
+  "Text: In der Kategorie Randonneur muss der Teilnehmer dem Organisator bei der Anmeldung den geplanten Startzeitpunkt nennen. Wenn er diesen im Nachhinein ändern möchte, ist der Organisator unbedingt mindestens eine Woche vor dem Start in Kenntnis zu setzen.",
+  "Text: In der Touristik-Kategorie sind die Teilnehmer nicht verpflichtet, den Startzeitpunkt anzugeben. Wenn sie jedoch einen anderen Startort wählen als den in der Kategorie Randonneur vorgeschriebenen, ist dies dem Organisator zum Zeitpunkt der Anmeldung mitzuteilen.",
+  "Text: Mit der Anmeldung erhält jeder Teilnehmer eine namentlich ausgestellte Streckenkarte und ein Rahmenschild. Die Streckenkarte dient als Kontrollnachweis auf der Strecke und wird vom Randonneur während des gesamten Tour mitgeführt."
+ ],
+ "https://aramuc.de/superrandonnee/teilnehmer-2026": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail"
+ ],
+ "https://aramuc.de/winter-brevets-saison-2027": [
+  "Feld: submit op",
+  "Feld: text Email",
+  "Feld: text mail",
+  "Text: Die Anmeldung öffnen wir immer erst 2 Wochen vor den jeweiligen Brevets. Da kann man dann ungefähr das Wetter schon abschätzen.",
+  "Text: Erfahrungsgemäß sind besonders unsere \"kürzeren\" Brevets (200 und 300 km) sehr schnell ausgebucht. Damit eure PBP-Qualifikation möglichst gesichert ist, bieten wir in der Saison 2027 in jedem Monat Brevets an. Während der Wintermonate sind das vor allen Dingen 200er, zwischen Weihnachten und Neujahr auch ein 300er. Damit habt ihr dann auch die Festive 500 in der Tasche :-)."
+ ]
+}
