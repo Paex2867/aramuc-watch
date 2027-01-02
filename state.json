@@ -8,6 +8,12 @@
   "Text: Die Anmeldungen für die beiden Lechtal- und Inn-Isar Rundfahrt sind geschlossen."
  ],
  "https://aramuc.de/anmeldung-winter-brevetserie": [
+  "Feld: checkbox submitted[brevets][200km_3][1]",
+  "Feld: checkbox submitted[brevets][200km_3][2]",
+  "Feld: checkbox submitted[brevets][200km_4][1]",
+  "Feld: checkbox submitted[brevets][200km_4][2]",
+  "Feld: checkbox submitted[brevets][300km_2][1]",
+  "Feld: checkbox submitted[brevets][300km_2][2]",
   "Feld: checkbox submitted[haftungsausschluss][1]",
   "Feld: checkbox submitted[starterliste][1]",
   "Feld: email submitted[persoenliche_angaben][honeypot]",
@@ -24,11 +30,12 @@
   "Feld: text submitted[persoenliche_angaben][nachname]",
   "Feld: text submitted[persoenliche_angaben][telefon]",
   "Feld: text submitted[persoenliche_angaben][vorname]",
+  "Text: 200 km 13.02.2027 (Isen) - Anmelden (je 6€)",
+  "Text: 200 km 23.01.2027 (Soli Dachau) - Anmelden (je 6€)",
+  "Text: 300 km 13.03.2027 (Spargel & Hopfen) - Anmelden (je 6€)",
   "Text: Anmelden (je 6€)",
   "Text: Anmeldung Winter-Brevetserie",
   "Text: Anmeldung Winter-Brevetserie | ARA München / Oberbayern",
-  "Text: Die Anmeldung für die 200 km Lechtal Rundfahrt am 28. Dezember und 300 km Isar-Inn Rundfahrt am 29. Dezember sind geschlossen.",
-  "Text: Die Anmeldungen für die Winter-Brevets in 2027 öffnen wir am 2. Januar .",
   "Text: sowie die Organisationsform an. Ihm ist bekannt, dass das Mindestalter 18 Jahre ist und die Teilnahme auf eigene Gefahr und Risiko erfolgt und dass er sich auf einer privaten Ausfahrt befindet und die StVO immer zwingend einzuhalten ist. Ihm ist bekannt, dass die Touren auf nicht abgesperrten Wegen und Straßen stattfinden, die nicht vorhersehbare Gefahrenstellen bergen können. Er bestätigt ausdrücklich die Richtigkeit aller von ihm angegebenen Daten. Die Startteilnahme erfolgt erst nach Eingang der Anmeldung und Zahlung des Startgeldes. Eine Rückerstattung des Startgeldes bei Nichtteilnahme erfolgt nicht. Der Teilnehmer erklärt, dass er gesund ist und der Herausforderung des Langstreckenfahrens gewachsen ist. Der Teilnehmer erklärt sich ausserdem damit einverstanden, dass die in der Anmeldung angegebenen Daten elektronisch gespeichert werden dürfen, und die von ihm gemachten Fotos und Videos ohne Vergütungsanspruch veröffentlicht werden dürfen."
  ],
  "https://aramuc.de/brevets": [
